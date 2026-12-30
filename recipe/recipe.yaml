@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.1"
+  version: "1.2.0"
   python_check_max: "3.14"
 
 package:
@@ -12,10 +12,10 @@ package:
 source:
   - target_directory: dist
     url: https://pypi.org/packages/source/p/python-debian/python_debian-${{ version }}.tar.gz
-    sha256: fe4fc3dc798dbf1f0ef5865e2b1b4f7cc0352b6a511b25ab7594906c64a73629
+    sha256: 5cacfc671585af51d210fa639eb70c566dcfd9b6a54e10b1b0d7f9a9f7334705
   - target_directory: src
     url: https://salsa.debian.org/python-debian-team/python-debian/-/archive/${{ version }}/python-debian-${{ version }}.tar.gz
-    sha256: dcb2643403363a244d3a36d19149fb33fd085e097cc7cfd595af8dc73b032f61
+    sha256: 20804c9b248913ee39bf46fdb8924dcde737cf28de1cd5cfaf71d05bac9d88dc
 
 
 build:
